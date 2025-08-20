@@ -1,0 +1,19 @@
+.right,
+.left,
+.container {
+  display: flex;
+  gap: 1rem;
+}
+
+.right,
+.left {
+  flex-direction: column;
+  align-items: start;
+  flex-grow: 1;
+}
+
+.textarea {
+  width: 100%;
+  box-sizing: border-box;
+  flex-grow: 1;
+}
